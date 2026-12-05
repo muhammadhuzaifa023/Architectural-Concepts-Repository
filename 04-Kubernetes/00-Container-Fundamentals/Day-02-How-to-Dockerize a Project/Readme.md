@@ -537,6 +537,7 @@ Once the Docker image has been created successfully, the next step is to run a c
 
 --- 
 so Here is the Imgae is being Generated
+
 ![Docker Image](Images/Docker%20Image12.png)
 
 
