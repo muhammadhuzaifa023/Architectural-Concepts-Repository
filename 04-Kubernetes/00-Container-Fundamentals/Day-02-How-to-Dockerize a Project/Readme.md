@@ -456,7 +456,7 @@ Execute the following command from the project root directory:
 docker build -t day02-todo .
 ```
 
-![Docker Image](Images/Docker%20Image11.webp)
+![Docker Image](Images/Docker%20Image11.png)
 
 ### Understanding the Docker Build Command
 
