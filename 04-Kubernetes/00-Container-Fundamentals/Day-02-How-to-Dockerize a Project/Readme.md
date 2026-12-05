@@ -359,5 +359,91 @@ docker logs containerid
 ```
 
 
+---
+
+## Saving and Exiting the Dockerfile Using Vim Editor
+
+After writing all the required Dockerfile instructions, we need to save the file and exit the Vim text editor.
+
+![Docker Image](Images/Docker%20Image10.png)
+
+### Save and Exit Command
+
+To save the Dockerfile and exit the Vim editor, execute the following command:
+
+```bash
+:wq!
+```
+
+### Understanding the :wq! Command
+
+The `:wq!` command is used in Vim to save changes to the current file and exit the editor.
+
+Let's understand each component:
+
+| Command | Description |
+|---------|-------------|
+| `:` | Enters Vim command-line mode. |
+| `w` | Writes (saves) changes to the file. |
+| `q` | Quits the Vim editor. |
+| `!` | Forces the write or quit operation when required. |
+
+### Step-by-Step Execution
+
+1. After editing the Dockerfile, press `Esc` to exit Insert Mode.
+2. Type the following command:
+
+   ```bash
+   :wq!
+   ```
+
+3. Press `Enter` to execute the command.
+4. Vim saves the Dockerfile and exits the editor.
+
+### Why Do We Need to Save the Dockerfile?
+
+Before building a Docker image, all Dockerfile instructions must be saved.
+
+Once the Dockerfile is saved, execute the following command from the project directory:
+
+```bash
+docker build -t my-node-app .
+```
+
+**Command Explanation:**
+
+- `docker build`: Builds a Docker image using the Dockerfile.
+- `-t`: Assigns a name or tag to the Docker image.
+- `my-node-app`: Specifies the image name.
+- `.`: Specifies the current directory as the build context.
+
+### Other Useful Vim Commands
+
+| Command | Description |
+|---------|-------------|
+| `:w` | Saves the file without exiting. |
+| `:q` | Exits the editor. |
+| `:wq` | Saves changes and exits. |
+| `:q!` | Exits without saving changes. |
+| `:wq!` | Forces save and exits the editor. |
+
+### Key Takeaway
+
+`:wq!` is a Vim editor command, not a Docker command. It allows us to save the Dockerfile and exit the editor before proceeding with the Docker image build process.
+
+---
+
+## Next Step: Build the Docker Image
+
+After saving and exiting the Dockerfile, we are ready to build our first Docker image.
+
+```bash
+docker build -t my-node-app .
+```
+
+This command reads the Dockerfile, executes its instructions, and creates a Docker image that can later be used to run a container.
+
+
+
 
   
