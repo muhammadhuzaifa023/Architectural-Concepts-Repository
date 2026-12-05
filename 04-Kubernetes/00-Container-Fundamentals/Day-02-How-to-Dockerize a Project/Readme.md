@@ -535,7 +535,9 @@ This image contains the application code, required dependencies, and runtime env
 
 Once the Docker image has been created successfully, the next step is to run a container using that image.
 
-
+--- 
+so Here is the Imgae is being Generated
+![Docker Image](Images/Docker%20Image12.png)
 
 
 
