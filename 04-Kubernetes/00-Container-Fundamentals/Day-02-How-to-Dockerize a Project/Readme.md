@@ -544,6 +544,8 @@ And We can check it through it on Docker Desktop
 
 ![Docker Image](Images/Docker%20Image13.png)
 
+So we can Build the Image and we can move the Image into Docker Hub 
 
+![Docker Image](Images/Docker%20Image14.png)
 
   
