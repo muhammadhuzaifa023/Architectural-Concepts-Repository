@@ -444,6 +444,99 @@ docker build -t my-node-app .
 This command reads the Dockerfile, executes its instructions, and creates a Docker image that can later be used to run a container.
 
 
+---
+
+## Building the Docker Image
+
+After creating and saving the Dockerfile, the next step is to build a Docker image using the Docker CLI.
+
+Execute the following command from the project root directory:
+
+```bash
+docker build -t day02-todo .
+```
+
+![Docker Image](Images/Docker%20Image11.webp)
+
+### Understanding the Docker Build Command
+
+The `docker build` command is used to build a Docker image based on the instructions defined in the Dockerfile.
+
+Let's understand each component of the command:
+
+| Command | Description |
+|---------|-------------|
+| `docker build` | Builds a Docker image using the Dockerfile. |
+| `-t` | Assigns a name and tag to the Docker image. |
+| `day02-todo` | Specifies the name of our Docker image. |
+| `.` | Specifies the current directory as the build context. |
+
+### What Happens When We Execute This Command?
+
+When we execute `docker build -t day02-todo .`, Docker performs the following operations:
+
+1. **Reads the Dockerfile:** Docker looks for a file named `Dockerfile` in the specified build context.
+2. **Loads the Build Context:** Docker makes the required project files available for the image-building process.
+3. **Executes Dockerfile Instructions:** Docker processes instructions such as `FROM`, `WORKDIR`, `COPY`, and `RUN`.
+4. **Installs Dependencies:** Docker executes the dependency installation commands defined in the Dockerfile.
+5. **Creates the Docker Image:** After successfully executing all required instructions, Docker generates the image and assigns it the name `day02-todo`.
+
+### Understanding the Build Context (.)
+
+The dot (`.`) at the end of the command represents the current directory.
+
+It tells Docker to use the current project directory as the build context.
+
+For example:
+
+```text
+getting-started-app/
+│
+├── src/
+│   └── index.js
+│
+├── package.json
+├── package-lock.json
+└── Dockerfile
+```
+
+When we execute the build command from this directory, Docker uses these project files and the Dockerfile to build the image.
+
+**Important:** Make sure you execute the command from the directory containing your Dockerfile.
+
+### Verify the Docker Image
+
+After the build completes successfully, use the following command to verify that the image has been created:
+
+```bash
+docker images
+```
+
+This command lists the Docker images available on your local machine.
+
+You should be able to find an image named `day02-todo` in the output.
+
+### Key Takeaway
+
+The `docker build` command converts our application code and Dockerfile instructions into a Docker image.
+
+This image contains the application code, required dependencies, and runtime environment needed to create and run a Docker container.
+
+**Remember:**
+
+- `docker build` creates an image.
+- `-t` assigns a name to the image.
+- `.` specifies the current directory as the build context.
+- Building an image does not automatically start a container.
+
+---
+
+## Next Step: Run the Docker Container
+
+Once the Docker image has been created successfully, the next step is to run a container using that image.
+
+
+
 
 
   
